@@ -10,13 +10,18 @@
 		<li>1.4</li>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<packageId>knord.clothmod</packageId>
-	<description>v1.6.5
+	<description>v1.7
 	
 Makes recipes feel little more "logical".
 
 This will make starting scenarios unable to build beds if there's no Cloth added to the base drops.
+
+1.7 update:
+Made compatible with RimWorld 1.7
+(No recipe changes from RimWorld 1.6.)
 
 1.6.5 update:
 Made compatible with RimWorld 1.6
